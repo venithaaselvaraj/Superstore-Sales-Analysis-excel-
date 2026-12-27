@@ -1,4 +1,3 @@
-# Superstore-Sales-Analysis-excel-
 # Superstore Sales Analysis Using Excel
 
 ## Project Overview
